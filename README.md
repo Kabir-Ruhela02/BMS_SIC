@@ -1,0 +1,2 @@
+# BMS_SIC
+This repo was created for python dsa and data science training of Samsung SIC in the month of may 2026
