@@ -1,0 +1,9 @@
+ls=[9,13,55,45,77,34,22,35,99,4]
+for i in range(len(ls)-1):
+    sml=ls[i]
+    for j in range(i+1,len(ls)):
+        if sml>ls[j]:
+            sml=ls[j]
+    sml_i=ls.index(sml)
+    ls[i],ls[sml_i]=ls[sml_i],ls[i]
+print(ls)
